@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerador de Senhas</title>
+    <link rel="stylesheet" href="efeitos.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Gerador de Senhas</h1>
+      <p>Defina o tamanho da senha e clicke em "Gerar"!</p>
+
+      <label for="length">Tamanho da senha:</label>
+      <input type="number" id="length" min="4" max="50" value="8" />
+
+      <button id="generate">Gerar Senha</button>
+      <div class="output">
+        <input type="text" id="password" readonly />
+      </div>
+    </div>
+    <script src="geradorDeSenhas.js"></script>
+  </body>
+</html>

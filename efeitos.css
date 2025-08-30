@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  color: #fff;
+}
+
+.container {
+  background: linear-gradient(
+    90deg,
+    rgba(42, 123, 155, 1) 0%,
+    rgba(50, 209, 116, 1) 50%,
+    rgba(132, 105, 255, 1) 100%
+  );
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 600px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  margin-bottom: 15px;
+  font-size: 40px;
+}
+
+p {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+input[type="number"] {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  width: 100%;
+  margin: 10px 0 20px;
+  text-align: center;
+  font-size: 20px;
+}
+
+button {
+  background: #0487c4;
+  border: none;
+  padding: 10px 20px;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+button :hover {
+  background: rgba(132, 105, 255, 1);
+}
+
+.output {
+  margin-top: 20px;
+}
+
+#password {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 7px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+}
